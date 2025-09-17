@@ -1,0 +1,58 @@
+<html>
+  <head>
+    <style>
+      body {
+        background-color: #3672cb; /* warna background */
+        text-align: center;
+        font-family: sans-serif;
+      }
+
+      button {
+        padding: 10px 20px;
+        font-size: 16px;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        margin: 0 15px;
+      }
+
+      #btn_mau {
+        background-color: #4CAF50;
+        color: white;
+      }
+      #btn_mau:hover {
+        background-color: #45a049;
+      }
+
+      #btn_gamau {
+        background-color: #f44336;
+        color: white;
+      }
+      #btn_gamau:hover {
+        background-color: #da190b;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h1>Halo Ca-Kajahimku!</h1>
+    <img src="Ca-Kajahim.png" width="250"/>
+    <h1>Would u like to be my Kajahim?</h1>
+
+    <div style="margin-top:20px;">
+      <button id="btn_mau" onclick="alert('wopp you kawann')">Of course</button>
+      <button id="btn_gamau" onclick="gamau(this)">Gamau</button>
+    </div>
+
+    <script>
+      function gamau(id) {
+        var mau = document.getElementById("btn_mau");
+        var i = Math.floor(Math.random() * 300) + 1;
+        var j = Math.floor(Math.random() * 100) + mau.offsetTop;
+        id.style.position = "absolute";
+        id.style.left = i + "px";
+        id.style.top  = j + "px";
+      }
+    </script>
+  </body>
+</html>
